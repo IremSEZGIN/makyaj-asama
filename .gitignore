@@ -1,0 +1,15 @@
+*.rar
+*.zip
+__pycache__/
+*.log
+*.tmp
+*.temp
+temp_*
+build/
+.dart_tool/
+makeup_env/
+sonn.rar
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.lock
